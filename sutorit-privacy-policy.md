@@ -40,11 +40,11 @@ SUTORIT hardware operates independently without requiring a residential router, 
 * Connecting your smartphone to this local network provides immediate access to the full control interface for your appliances.
 * **Autonomous Scheduling:** Timers and schedules are executed directly on the hardware itself, ensuring reliable operation even during internet outages.
 
-## 6. Voice Assistant Integrations (Google Home & Optional Third-Party Services)
+## 6. Voice Assistant Integrations (Google Home & Amazon Alexa Optional Third-Party Services)
 
-When you explicitly choose to link your SUTORIT/SwipHome setup with a voice assistant such as **Google Home**:
+When you explicitly choose to link your SUTORIT/SwipHome setup with a voice assistant such as **Google Home** & **Amazon Alexa**:
 
-* **OAuth 2.0 & Voice Link Code:** Account linking uses an encrypted Voice Link Code processed through our official fulfillment endpoints (`https://voice.sutorit.in/oauth/authorize` and `https://voice.sutorit.in/fulfillment`).
+* **OAuth 2.0 & Voice Link Code:** Account linking uses an encrypted Voice Link Code processed through our official fulfillment endpoints.
 * **Minimal Command Processing:** Only the device states and control commands required to fulfill your voice request (e.g., turning a light or switch on/off) are transmitted between Google and your linked device.
 * **Data Control & Unlinking:** You can revoke access at any time by unlinking **SwipHome** from the Google Home app.
 
