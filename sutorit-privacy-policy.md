@@ -50,7 +50,7 @@ When you explicitly choose to link your SUTORIT/SwipHome setup with a voice assi
 
 ## 7. Website & Support Communications (`sutorit.in`)
 
-When you visit `https://sutorit.in` or contact us via email (`official@sutorit.in`, `support@sutorit.in`, or `subhadip@sutorit.in`):
+When you visit `https://sutorit.in` or contact us via email (`official@sutorit.in`, `support@sutorit.in`):
 
 * We collect only the information you voluntarily provide (such as your email address and message details) solely to respond to your support, product, or certification inquiries.
 * We do not use invasive cross-site tracking or sell visitor information to third-party advertisers.
