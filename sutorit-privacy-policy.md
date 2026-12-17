@@ -45,8 +45,8 @@ SUTORIT hardware operates independently without requiring a residential router, 
 When you explicitly choose to link your SUTORIT/SwipHome setup with a voice assistant such as **Google Home** & **Amazon Alexa**:
 
 * **OAuth 2.0 & Voice Link Code:** Account linking uses an encrypted Voice Link Code processed through our official fulfillment endpoints.
-* **Minimal Command Processing:** Only the device states and control commands required to fulfill your voice request (e.g., turning a light or switch on/off) are transmitted between Google and your linked device.
-* **Data Control & Unlinking:** You can revoke access at any time by unlinking **SwipHome** from the Google Home app.
+* **Minimal Command Processing:** Only the device states and control commands required to fulfill your voice request (e.g., turning a light or switch on/off) are transmitted between Google / Alexa and your linked device.
+* **Data Control & Unlinking:** You can revoke access at any time by unlinking **SwipHome** from the Google Home and Amazon Alexa app.
 
 ## 7. Website & Support Communications (`sutorit.in`)
 
